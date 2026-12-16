@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>Gizlilik Politikası / Privacy Policy — Siyah Küp Studio</title>
+<style>
+  :root {
+    --accent: #1b1b1d;
+    --ink: #22242c;
+    --muted: #5d6170;
+    --band: #1d1d1d;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #fff; color: var(--ink);
+    font: 15px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  header {
+    background: radial-gradient(ellipse at 30% 0%, #333 0%, var(--band) 70%); color: #fff;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 22px 6vw;
+  }
+  .brand { display: flex; align-items: center; gap: 14px; color: #fff; text-decoration: none; }
+  .brand img { width: 64px; height: 64px; flex: none; border-radius: 12px; }
+  .brand b { font-size: 1.45rem; font-weight: 800; letter-spacing: 1px; line-height: 1.1; }
+  .brand small { display: block; font-size: .8rem; font-weight: 500; color: #d0d0d0; letter-spacing: 4px; margin-top: 2px; }
+  nav { display: flex; gap: 6px; }
+  nav a {
+    color: #fff; text-decoration: none; font-weight: 600; font-size: .9rem;
+    padding: 7px 14px; border-radius: 999px; border: 1px solid #ffffff33;
+  }
+  nav a:hover { background: #ffffff1a; }
+  main { max-width: 880px; margin: 0 auto; padding: 48px 6vw 24px; }
+  h1 { color: var(--accent); font-size: clamp(1.9rem, 5vw, 3rem); font-weight: 800; line-height: 1.2; margin: 0 0 14px; }
+  .date { font-size: 1.1rem; font-weight: 600; margin: 0 0 36px; }
+  h2 { color: var(--accent); font-size: clamp(1.35rem, 3.4vw, 1.9rem); font-weight: 700; margin: 40px 0 10px; }
+  h3 { font-size: 1.05rem; margin: 24px 0 6px; }
+  p, li { color: var(--muted); }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  main a { font-weight: 600; }
+  .lang-sep { border: 0; border-top: 1px solid #e3e5ec; margin: 72px 0 0; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 40px 16px 56px; }
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="./" aria-label="Siyah Küp Studio">
+    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCADAAMADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD5fpPakJ5oGaAEo6UvekP1oAQ8U0+tL3pMUAJx1zQcnpSEEGjn6UAGKSlPSpbWzur2Xy7aFnI6kcBfqe1AFfvVqz026veYo8J3kbhf/r/hXQWfh23gxJeMJ5Ouz+Af4/54rSYbQAMADgADpQBxN5YXNm+2aP5SeHXlT+NVD1ru5FV0KsAwPUEZzWJe6HE+XtGEbf3G+6fp6UAc6euaSpprea3l8uaMo3v/AEqI+lADT7Uh74FLznFJQA2kNOOKbQAlFLzikNADelIR1pe1IaANrvRS0h60AIe+Kac+tOxSYoASk9aU5FCqzsFVSSTgADJJoAbTobe4uLgQ28byyN0RBkmul0vwddz4m1JjaxHnyxzIf6L+PPtXWW1jZafb+TZwJEp6kcs31PU0Acpp/hMBRLqknPXyIz/Nv6D863BDFbwiKCNY416IgwKuP3qBxmgCq5qB6sP61XchQWYgAdSTgCgCFuPrUTHip3Uq5VlIPXBGKgYUAV5o45kMcsaup7EViXmkFSXtGLD+4x5/A1uuKhYc0Ack6sjFXUqw6qeKZmunubeKdcSoGx0PcfjWPcabLHloT5iew5FAGfjB70nQe9OIIHvTcYz3oAO9N70tGKAG4pM0pyOlJigDazSZ7UfXNKBz0oASkJwpNauk+HtV1qTNpBtgBw1xJwg/HufYV3ukeEdM0kLLIPtd0OfNlX5VP+yvb6nJoA4rSfCep6oqzSKbS2PPmyjlh/sr1P1OBXbaZoWnaOubWHdNjBnk5c/T0+grZYnPXP1qCQnmgCCTBqu9TtnmoHHFAED49KrvwKz9f8T6P4ejzqFyPNIytvH80jfh2+pryvxD4/1TWg0FrmwtDxsjb52H+039BQB3eveNNG0fdCJftd2OPJiOQp/2m6D+deXa74o1XWiy3E5jt88W8XCj6+v41jE96jducUAdh4b8Y6jpsKW07fbbVOBBMxyo/wBhuq/Tke1d/p+saZrYA06c+fjJtJcLKPoOjj3Xn2FeKW8hV+tacb5IYEgg5BHY+ooA9eccdKhfiuU0zxpdRKtvq8bXsQ4EwIEyj6nh/wDgXPvXT29xa6jbG50+4W4iXltow0f+8p5X69PegBrc1GeKlYYHFRHrzQBUuLWGfJYYb++OtZVxZyw5Y/Mv95f61uMMUw9etAHOmkrXuLKKQlk+RvYcH8KzZreWA/vF47MOhoAhNJ7UvSkNIDZ/CkOdvelJwKbztNMDpvDnxSaOKLT/ABBbBolAVbu2QAqP9pBwfquD7GvR7a7s76yW8sLqK5gbpLE24fT2Psea+bRwBWhpWtanol59q0u8kt5DwwXlXHoynhh9aAPoJuvNQP1rj9B+JGm6gFt9aRdPuTx5y5MDn+afjke4rsH5VXUhlYblZTkMPUHoRQBA4qu5xVhzx1qvJnNIDz/xT8ObLWLmW/06b7FeuSzhstHIfcdVPuPyryzV9E1TQroW+p2jwk/dfqj/AO6w4NfRbVQvrS2vrV7a8gjnhfho5FDA/hTA+cSc96jNel6/8M1w9z4fn2nr9kmbj/gL/wBD+decXlrc2N21tdwSQTL1SQYIoAjQ4er8MnA5rNBwasxMeKANNWzVi2uri0uUubWeSCZOVkjbaw/Gs9JMDmuy8PeBtT1gLcXubC0PO6Rf3jj/AGV7fU4/GgC1pXitr+eOz1C1drhztSe0jyWP+1GOv1X8jXR3ljdWUgS5iKZ+6eob6Gt7R9A0rQISmnW4RiMNM53SP9W9PYYFajFZIzFIiujdUYZBoA4IjIpjDHHSuj1HQo0jaezkCAAlo5DwB7N2/H86851PxXCoaLTU81+nmt90fQd6ANq6uba0hMtzMsaDue/09a5yfXZ766FpYL5cLfelYZbHc+1c/c3NxdzGW5laRz3Y9PpWzpVv5Np5rj55efovb/GgC8aYetPJGMCm/hQBr5pex+lJ07UZ+U0AcwOlOpo6Uo6UAOFbmg+K9X0BglrMJbUnLWs2WjP07qfcY/GsOgUAey6L4u0jXtsSSfZLw8fZZ2ALH/Ybo304PtWvICpIIwRxg14IOvIrqtG8dapp6pbX+7ULUDAEjfvYx/sv3+jZH0oA9Hc81Xk64PNN07VdN1m2M2nXAkYDLxMNsifVfT3GR70+QUAVpBWRqui6dq9v5Go2qTKPuk8Mn+63UVsuOKgfpQB5Lr/w+vbDdcaQ7XkHXyiMSr/Rvw59qw9I0HU9TuPLihMSA4eWbKqvt6k+wr211yearXFrFL8zLhx0cdf/AK9AGf4c8LaNpISbyxdXg58+YZ2n/ZXov15PvXXRvk5zXNRNLbPhvmX+8K1re6DKOaQGqGyOelLnHSqqSj1qR7iC3spbq5kCQxKXdj2AGaYHKfELxANP0EaVA+Lm8GGI6rH3/Pp+deSVf1zVJta1+41GUEeY2ET+4g+6PyrPzQBZsbb7VeqhHyD5n+npXRn2qrptr9mshuH7x/mb29BVog9qAEHFNPWnGmmgDYGCaD0IpuaXnBzQBzA6UoNNB4pR1oAd1p4qvc/8eM3+4f5Vh2mr3MBCSgyxj1PI+hoA6SgVBb3cF2m6F8kdVPBH1FTikBLFNNBMk0EjxSocq6MVZT7EV2Ok+OG+WDXIzIOn2qFfmH+8vRvqMH61xdKKYHryTW91ai5tJ0uIG4EkZyPofQ+xwajavL7DULzTbr7RY3Dwv0O3ow9GB4I+tdjp3i6yvAI9RVbOX/nouTE39V/UfSgDZcVn3+o2em2/n31wkSds9W+g6mub1vx7FGWt9FjEp6faZF+Uf7q9/qa4W6u7m9uWuLud5pW6s5yf/rUAdLrPjK4uw0GmKbaLoZG++3+FbWh37JpNqHcs3lrkk5J4rzvpXSafdlbOFc9EAoA9GtL0ScZrl/iFrzJaxaHbvzJiWcj+7/Cv9fwFMi1ZLO3a4lPyoM49fauGvbya/v5bydsyStuJ9PagCD61b0y1+03uXGY4/mb39BVM5zgZNdLY24tLJYz98/M596ALOcdaaTk0Z5puenFAC/rTSMUZNNOSf8KANjgdqCRik70vagDlh0xThRLFLbybJkKnsex+hpO1AD/lPDKGXoVYcEehpsmjaVdJm2xaTH/lnI2Y2/3WP3fo350o607tQBh3Ol3VjdFXjeGRefQj3+lWLbVnixHeKWH99Rz+IrdhuisIt540uIO0Un8Pup6qfpx6g1WuNEhvRu012kbr9nfAkH07P+HPtQA6KSOZA8Th1PcVJXOGG6sZi0TMjDqP6EVoWurxSER3Q8p+m7+E/wCFAGpS9RimhgRkHIPQinjgZpAc4B2paO9GecUwExWhay7UUe1VJba4htxO0LbD/F1x9fSi3fClyeAMmgC7qV2XjW2B4+839KzO1KzM7lm6k80KpdgqjJJwB60AX9KtfNuvPYZSLke7dq2i1QW8a21skC9uSfU96duoAfnNGaZu96N1ADiQTSZ5pueTQSKANnJFAYdzSdT0pVHBzQB0lj4SSa1S51d18iRQ6wxsGLD1LdB+GfwrmfEeh6daTNLpU7KueYJDnH+639D+dZWmeItS0lDDbzeZbMfmt5CSh9x/dPuKsTTf2wC1qxEp627n5/8AgPZvw59qAMhSc0/8azrr7TbTEjKsOoP9RSwanG52TDy29f4T/hQBoA04HHNMB4yOaUGgC49zFdrs1KIz9hOvEq/j/EPZvzFZd9oR8prizdbiAdXQYKf7y9V/l71ZzUsUskEolido3HRlOCKAOehmu9PbCHKf3G5H/wBatez1KG7baT5b/wB1j1+h71elSx1AEXSC3mP/AC2iX5D/ALyDp9V/KsfUNFntSDgNG/3JEO5G+hH8utAGfNcJE2B8x9BUAnkL792MdAKm+xP3H4ngCnpDFEc8SN6kcD8O9AF/T9SmiUNNkp/Oobq4S4mLRwJCp5Kr396gZixyTk0lAB3q3p7QpeBpTggfLnpmqdFAHRls0BqyLW+aLCS/MnY91rRV1dQytkHuKAJt3NJk5qPPPPSjNAEuaC3FR5pcmgDe79aN3BpnP+RSqD3NAHKinBsUw0ZoAvG8F0gj1BDMvQSg4kX8f4h7H8xVO70PMDXNo63EI5ZkHKf7y9V/l70A1JFPLDKJYZHjcdGU4IoAyEmubJtq8p/cbp+HpWjbX8Nx8oOx/wC63X8PWrb/AGK+G26QW8p/5bRL8h/3lHT6r+VZd9o81ttcqGjblJEO5W+hH/66ANMGlB4rFhvp7chJwZE6c/eH+NbAoAkBqe3uJLctsb5X4ZGAZW+oPBqsKcDyM0AY0sryNl2z6e1R5pGPJpKAF70E0martcosxQg4HBagCxmjNNBBGQcj1FITzQA7NTQXDwNleVPVTVbdS596ANyKdJk3I31B6in5rBWRo33IxBrTtrxJhsYhX9Ox+lAFzd2pQajzzShqAOh+o/OkLYBo7000Ac3f29xHePJEA6E52dMfSq8cyucDII6qeCK6C5jDdqybm0ST7y8jow4IoAg3UuagYTQf6wGRP7yjkfUU9JFddyMCPUUATA8VPBdTW4YRsCj/AH43G5H+oP8APrVbOaUGgCxLY2N/loWFtN/zykb5G/3W7fRvzoJ+Y1EDxTgaAJe1KMk1HmnA80AYh6mkJxSk8mmE0AGaz5f9e/8AvGr+aoS/65vrQAsczxHA5HcVbWRXXKnNUMU5SynIJBoAvUmaiSZWGG4NO+d+nyj1NACswX1z2FOh8wTK2BweFPNIqBfr6mrMK/NmgDVR9yAnrTs1WjbjFTg0AdGDR9aTjFITzzQBHKOKpSpkGrr81Xdc9KAKDx89M1TltAWMkZ8t/Ve/1HetN1qArxQBmGV4ji4UL6OPun/CplPerLRgjBGaqPatGcwMFH9xvun6elAEoanA1WSYb9jgo/8Adbv9PWpwaAJA1ODVGDxTgeKAMUnk00mlJphoAdmqjjMrfWrGeaj25Y/WgCIJzTxGKkC04DFACIijtUg9KQU4CgBQOanj4qJRUy0AWIzxUobjFQrTxQB1J6UZzTc89aM0AI1Qt6VKxqJvagCFhULLVhh6VERxQBAy1GR6VOw9qjK0AVpIkkXa6Bh71XMc0HKEyp/dP3h9D3q+RTcUAVI5kkB2nkdQeCPwqZTTZbZJDuIIYdGHBFQl5oQRKu9f76jn8RQBmN1pjMB1P4UhLMcKCB6kU5UxzjJ9aAGgM3+yP1p4UYp2KADQA3FOxShT6Uu2gBAKUDmlCnvTwtACqKlWmhaeq0gHipBTAOKkFAH/2Q==" alt="" width="64" height="64">
+    <span><b>SİYAH KÜP</b><small>STUDIO</small></span>
+  </a>
+  <nav><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
+</header>
+
+<main>
+<!-- ============================ TÜRKÇE ============================ -->
+<article id="tr" lang="tr">
+  <h1>Siyah Küp Studio - Gizlilik Politikası</h1>
+  <p class="date">Yürürlük Tarihi: 16 Aralık 2026</p>
+
+  <h2>1. Amaç</h2>
+  <p>Bu Gizlilik Politikası, Siyah Küp Studio'nun ("Siyah Küp", "biz") oyunlarında hangi bilgilerin toplandığını, bu bilgilerin nasıl kullanıldığını, kimlerle paylaşıldığını ve bunlar üzerinde hangi haklara sahip olduğunu açıklar. Amacımız, oyunlarımızı oynarken verilerinin nereye gittiğini açık ve anlaşılır biçimde bilmeni sağlamaktır.</p>
+
+  <h2>2. Kapsam</h2>
+  <p>Bu politika, Siyah Küp Studio tarafından yayınlanan mobil oyunlar (başta Google Play'deki <strong>HOPPA!</strong>, paket adı <code>com.hoppa.app</code>) ve bu web sayfası için geçerlidir (birlikte "Hizmetler"). Politika; Türkiye'deki 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK), Avrupa Birliği Genel Veri Koruma Tüzüğü (GDPR) ve diğer ilgili düzenlemeler gözetilerek hazırlanmıştır. Hizmetleri kullanarak bu politikayı okuduğunu kabul etmiş olursun. Kabul etmiyorsan lütfen Hizmetleri kullanma. Oyunlarımızda yer alan üçüncü taraf hizmetlerin kendi uygulamalarından ve politikalarından bu taraflar sorumludur.</p>
+
+  <h2>3. Topladığımız Bilgiler</h2>
+  <p>Siyah Küp'ün kendi sunucusu yoktur ve oyunlarımızda hesap açman gerekmez. Topladığımız bilgiler en aza indirilmiştir; aşağıda tek tek açıklanmıştır.</p>
+
+  <h3>3.1 Doğrudan Senin Verdiğin Bilgiler</h3>
+  <p>Oyun içinde senden ad, e-posta, telefon, adres ya da şifre istemeyiz. Bize e-postayla ulaşırsan, yalnızca yanıt verebilmek için e-posta adresini ve mesajında paylaştığın bilgileri kullanırız.</p>
+
+  <h3>3.2 Cihazında Saklanan Oyun Verileri</h3>
+  <p>Skorların, altın ve elmasların, açtığın karakterler ve temalar, görevler, başarımlar ve ayarların <strong>yalnızca kendi cihazında</strong> saklanır; bize gönderilmez. Bu veriler oyundaki "İlerlemeyi Sıfırla" seçeneğiyle ya da oyunu kaldırarak silinir.</p>
+
+  <h3>3.3 Otomatik Olarak Toplanan Bilgiler</h3>
+  <p>Oyunlarımızdaki Google yazılım geliştirme kitleri (SDK) çalışırken cihazından bazı teknik bilgileri otomatik olarak alabilir: reklam kimliği (Android Advertising ID), IP adresi ve buna dayalı yaklaşık ülke/bölge, cihaz modeli ve üreticisi, işletim sistemi ve sürümü, dil ve saat dilimi, uygulama sürümü, reklam etkileşimleri ve çökme/performans bilgileri. Bu bilgiler doğrudan bu sağlayıcılara gider; Siyah Küp yalnızca kimliğini belirlemeyen toplu raporları (örneğin gösterilen reklam sayısı) görür.</p>
+
+  <h3>3.4 Reklam Ağları</h3>
+  <p>Oyunlarımızda <strong>Google AdMob</strong> aracılığıyla reklam gösterilir: oyuncunun isteğiyle izlenen ödüllü reklamlar (örneğin devam etmek ya da altını katlamak için) ve ara sıra gösterilen geçiş reklamları. AdMob, 3.3'te sayılan bilgileri reklam sunmak, reklam performansını ölçmek, sıklığı sınırlamak ve dolandırıcılığı önlemek için kullanır. Rıza gerektiren bölgelerde (Avrupa Ekonomik Alanı, Birleşik Krallık, İsviçre) reklamlardan önce Google'ın rıza formu gösterilir ve kişiselleştirilmiş reklamlar yalnızca izin verirsen sunulur.</p>
+
+  <h3>3.5 Google Play Oyun Hizmetleri</h3>
+  <p>Liderlik tablolarını kullanırsan, Google Play Oyun Hizmetleri profil adını, profil resmini, oyuncu kimliğini ve skorlarını işler; bunlar diğer oyunculara gösterilebilir. Bu verileri Google saklar. Profil görünürlüğünü Google Play Games uygulamasının ayarlarından yönetebilirsin.</p>
+
+  <h3>3.6 Üçüncü Taraf Ödeme İşlemleri</h3>
+  <p>Uygulama içi satın almalar tamamen <strong>Google Play Faturalandırma</strong> üzerinden yapılır. Kredi kartı, banka bilgisi, ad veya fatura adresi gibi ödeme bilgilerini hiçbir zaman görmez ve saklamayız. Google bize yalnızca satın alınan ürünü ve satın almanın onaylandığını bildirir; bu bilgi ürünü sana teslim etmek ve satın almaları geri yüklemek için kullanılır.</p>
+
+  <h3>3.7 Cihaz Sensörleri</h3>
+  <p>Eğim kontrolünü seçersen telefonunun hareket sensörü yalnızca oyun sırasında karakteri yönlendirmek için cihazında kullanılır; kaydedilmez ve kimseyle paylaşılmaz. Oyunlarımız konum, kamera, mikrofon, rehber veya dosyalarına erişim istemez.</p>
+
+  <h2>4. Bilgileri Nasıl Kullanırız</h2>
+  <ul>
+    <li>Oyunu çalıştırmak, ilerlemeni cihazında saklamak ve satın aldığın ürünleri teslim etmek,</li>
+    <li>Reklam göstermek ve ödüllü reklamların ödülünü vermek,</li>
+    <li>Liderlik tablolarını ve başarımları sunmak,</li>
+    <li>Hataları gidermek, oyunu iyileştirmek ve kötüye kullanımı önlemek,</li>
+    <li>Sorularını ve destek taleplerini yanıtlamak,</li>
+    <li>Yasal yükümlülükleri yerine getirmek.</li>
+  </ul>
+  <p>Hukuki dayanaklarımız: oyunu sana sunmak (sözleşmenin ifası), hizmetleri güvenli ve ücretsiz tutmak (meşru menfaat) ve gerektiği yerde açık rızandır (kişiselleştirilmiş reklamlar).</p>
+
+  <h2>5. Bilgilerin Paylaşılması</h2>
+  <p>Kişisel verilerini <strong>satmayız</strong>. Bilgiler yalnızca şu durumlarda paylaşılır:</p>
+  <ul>
+    <li><strong>Hizmet sağlayıcılar:</strong> Google (AdMob, Play Oyun Hizmetleri, Play Faturalandırma), yukarıda açıklanan amaçlarla ve kendi politikalarına göre. Ayrıntılar: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>, <a href="https://policies.google.com/technologies/partner-sites">Google'ın iş ortaklarının uygulamalarındaki verileri kullanımı</a>.</li>
+    <li><strong>Yasal zorunluluk:</strong> Bir mahkeme kararı veya yetkili makamın yasal talebi olduğunda.</li>
+    <li><strong>Devir:</strong> Siyah Küp'ün bir oyunu başka bir şirkete devredilirse, bu politika kapsamında korunmaya devam etmek şartıyla.</li>
+  </ul>
+
+  <h2>6. Yurt Dışına Aktarım</h2>
+  <p>Google hizmetleri verileri Türkiye ve Avrupa dışındaki (örneğin ABD'deki) sunucularda işleyebilir. Bu aktarımlar Google'ın standart sözleşme hükümleri ve ilgili mevzuattaki güvenceler çerçevesinde yapılır. Hizmetleri kullanarak bu aktarımlara rıza göstermiş olursun.</p>
+
+  <h2>7. Rızanı Geri Çekme ve Reddetme</h2>
+  <ul>
+    <li>Reklam rızanı oyunda <em>Ayarlar → GİZLİLİK AYARLARI</em> bölümünden istediğin zaman değiştirebilirsin (rıza gereken bölgelerde görünür).</li>
+    <li>Android'de <em>Ayarlar → Google → Reklamlar</em> bölümünden reklam kimliğini sıfırlayabilir ya da silebilirsin; bu durumda kişiselleştirilmiş reklam gösterilmez.</li>
+    <li>Ödüllü reklamları izlemek her zaman isteğe bağlıdır. "Reklamları Kaldır" satın alımı geçiş reklamlarını kapatır.</li>
+    <li>Liderlik tablolarına katılmak isteğe bağlıdır; Play Games'te oturum açmazsan skorun gönderilmez.</li>
+  </ul>
+
+  <h2>8. Erişim, Düzeltme, Silme ve Kısıtlama Hakları</h2>
+  <p>KVKK'nın 11. maddesi ve GDPR kapsamında; verilerinin işlenip işlenmediğini öğrenme, bunlara erişme, düzeltilmesini veya silinmesini isteme, işlemenin kısıtlanmasını ya da itiraz etme, veri taşınabilirliği ve yetkili veri koruma kurumuna (Türkiye'de Kişisel Verileri Koruma Kurumu) şikâyette bulunma hakların vardır. Cihazındaki oyun verilerini kendin silebilirsin (3.2). Google tarafından tutulan veriler için <a href="https://myaccount.google.com/">Google Hesabı</a> araçlarını kullanabilirsin. Diğer talepler için 14. maddedeki adrese yaz; en geç 30 gün içinde yanıt veririz.</p>
+
+  <h2>9. Saklama Süresi</h2>
+  <p>Cihazındaki oyun verileri oyunu kaldırana ya da ilerlemeni sıfırlayana kadar kalır. Bize gönderdiğin e-postaları talebin sonuçlandıktan sonra makul bir süre içinde sileriz. Google hizmetlerinin topladığı verilerin saklama süreleri Google'ın politikalarına tabidir.</p>
+
+  <h2>10. Bilgilerin Güvenliği</h2>
+  <p>Kendi sunucumuz olmadığından kişisel verilerin bizim tarafımızda bir veritabanında tutulmaz. Google hizmetleriyle iletişim şifreli bağlantılar (HTTPS) üzerinden yapılır. Yine de internet üzerinden hiçbir aktarımın tamamen güvenli olduğu garanti edilemez.</p>
+
+  <h2>11. Çocukların Gizliliği</h2>
+  <p>Oyunlarımız 13 yaşından küçük çocuklara yönelik değildir ve bu yaştaki çocuklardan bilerek kişisel veri toplamayız. Çocuğunun bize veri verdiğini düşünüyorsan 14. maddedeki adresten bize ulaş; bu veriyi sileriz.</p>
+
+  <h2>12. Hesap Verebilirlik ve Şikâyetler</h2>
+  <p>Bu politikaya uyduğumuzu düşünmüyorsan önce bize yaz; şikâyetini inceleyip yanıtlarız. Sonuçtan memnun kalmazsan bulunduğun ülkenin veri koruma kurumuna başvurabilirsin.</p>
+
+  <h2>13. Politikadaki Değişiklikler</h2>
+  <p>Bu politikayı zaman zaman güncelleyebiliriz. Güncel sürüm her zaman bu sayfada, yeni yürürlük tarihiyle yayınlanır. Önemli değişikliklerde oyun içinde ya da mağaza sayfasında bilgi verebiliriz.</p>
+
+  <h2>14. Veri Sorumlusu ve İletişim</h2>
+  <p>Veri sorumlusu: <strong>Siyah Küp Studio</strong><br>
+  E-posta: <a href="mailto:siyahkupstudio@gmail.com">siyahkupstudio@gmail.com</a></p>
+</article>
+
+<hr class="lang-sep">
+
+<!-- ============================ ENGLISH ============================ -->
+<article id="en" lang="en">
+  <h1>Siyah Küp Studio - Privacy Policy</h1>
+  <p class="date">Effective Date: December 16, 2026</p>
+
+  <h2>1. Purpose</h2>
+  <p>This Privacy Policy explains what information is collected in the games of Siyah Küp Studio ("Siyah Küp", "we", "us"), how it is used, who it is shared with and what rights you have over it. Our goal is to make it clear and easy to understand where your data goes when you play our games.</p>
+
+  <h2>2. Scope</h2>
+  <p>This policy applies to the mobile games published by Siyah Küp Studio (in particular <strong>HOPPA!</strong> on Google Play, package name <code>com.hoppa.app</code>) and to this web page (together, the "Services"). It has been written with Turkey's Personal Data Protection Law No. 6698 (KVKK), the EU General Data Protection Regulation (GDPR) and other applicable laws in mind. By using the Services you acknowledge that you have read this policy. If you do not agree, please do not use the Services. Third-party services included in our games are responsible for their own practices and policies.</p>
+
+  <h2>3. Information We Collect</h2>
+  <p>Siyah Küp does not operate its own servers and our games do not require you to create an account. We keep the information collected to a minimum, as described below.</p>
+
+  <h3>3.1 Information You Give Us Directly</h3>
+  <p>We do not ask for your name, email, phone number, address or password in our games. If you contact us by email, we use your email address and whatever you share in your message only to reply to you.</p>
+
+  <h3>3.2 Game Data Stored on Your Device</h3>
+  <p>Your scores, gold and gems, unlocked characters and themes, quests, achievements and settings are stored <strong>only on your device</strong> and are never sent to us. This data is deleted with the in-game "Reset Progress" option or by uninstalling the game.</p>
+
+  <h3>3.3 Automatically Collected Information</h3>
+  <p>The Google software development kits (SDKs) in our games may automatically receive certain technical information from your device: advertising ID (Android Advertising ID), IP address and the approximate country/region derived from it, device model and manufacturer, operating system and version, language and time zone, app version, ad interactions and crash/performance information. This information goes directly to those providers; Siyah Küp only sees aggregated reports that do not identify you (for example, the number of ads shown).</p>
+
+  <h3>3.4 Ad Networks</h3>
+  <p>Our games show ads through <strong>Google AdMob</strong>: rewarded ads that players choose to watch (for example to continue a run or double their gold) and occasional interstitial ads. AdMob uses the information listed in 3.3 to serve ads, measure ad performance, limit frequency and prevent fraud. In regions where consent is required (the European Economic Area, the United Kingdom and Switzerland), Google's consent form is shown before ads, and personalized ads are only served if you allow them.</p>
+
+  <h3>3.5 Google Play Games Services</h3>
+  <p>If you use leaderboards, Google Play Games Services processes your profile name, profile picture, player ID and scores, which may be shown to other players. This data is stored by Google. You can manage your profile visibility in the Google Play Games app settings.</p>
+
+  <h3>3.6 Third-party Payment Processing</h3>
+  <p>In-app purchases are handled entirely through <strong>Google Play Billing</strong>. We never see or store payment details such as your card or bank information, name or billing address. Google only tells us which product was purchased and that the purchase was confirmed; we use this to deliver the item and to restore purchases.</p>
+
+  <h3>3.7 Device Sensors</h3>
+  <p>If you choose tilt controls, your phone's motion sensor is used on your device only to steer the character during play; it is not recorded or shared. Our games do not request access to your location, camera, microphone, contacts or files.</p>
+
+  <h2>4. How We Use Information</h2>
+  <ul>
+    <li>To run the game, keep your progress on your device and deliver the items you buy;</li>
+    <li>To show ads and grant rewards for rewarded ads;</li>
+    <li>To provide leaderboards and achievements;</li>
+    <li>To fix bugs, improve the game and prevent abuse;</li>
+    <li>To answer your questions and support requests;</li>
+    <li>To comply with legal obligations.</li>
+  </ul>
+  <p>Our legal bases are providing the game to you (performance of a contract), keeping the Services safe and free to play (legitimate interests) and, where required, your consent (personalized ads).</p>
+
+  <h2>5. How We Share Information</h2>
+  <p>We do <strong>not sell</strong> your personal information. Information is shared only:</p>
+  <ul>
+    <li><strong>With service providers:</strong> Google (AdMob, Play Games Services, Play Billing), for the purposes described above and under their own policies. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</li>
+    <li><strong>When required by law:</strong> in response to a court order or a lawful request from a competent authority.</li>
+    <li><strong>On transfer:</strong> if a Siyah Küp game is transferred to another company, provided your information remains protected under this policy.</li>
+  </ul>
+
+  <h2>6. International Transfer</h2>
+  <p>Google services may process data on servers outside Turkey and Europe (for example in the United States). These transfers rely on Google's standard contractual clauses and the safeguards provided by applicable law. By using the Services you consent to these transfers.</p>
+
+  <h2>7. Withdrawing Consent and Opting Out</h2>
+  <ul>
+    <li>You can change your ad consent at any time in the game under <em>Settings → PRIVACY SETTINGS</em> (shown in regions where consent is required).</li>
+    <li>On Android you can reset or delete your advertising ID under <em>Settings → Google → Ads</em>; personalized ads are then no longer shown.</li>
+    <li>Watching rewarded ads is always optional. The "Remove Ads" purchase turns off interstitial ads.</li>
+    <li>Leaderboards are optional; if you do not sign in to Play Games, your score is not submitted.</li>
+  </ul>
+
+  <h2>8. Rights of Access, Rectification, Erasure and Restriction</h2>
+  <p>Under Article 11 of the KVKK and the GDPR, you have the right to learn whether your data is processed, to access it, to request its correction or deletion, to restrict or object to processing, to data portability and to lodge a complaint with your data protection authority. You can delete the game data on your device yourself (3.2). For data held by Google, use your <a href="https://myaccount.google.com/">Google Account</a> tools. For any other request, write to the address in Section 14; we will respond within 30 days.</p>
+
+  <h2>9. Data Retention</h2>
+  <p>Game data on your device remains until you uninstall the game or reset your progress. We delete emails you send us within a reasonable time after your request has been resolved. Retention of data collected by Google services is governed by Google's policies.</p>
+
+  <h2>10. Security of Your Information</h2>
+  <p>As we do not run our own servers, your personal information is not kept in a database on our side. Communication with Google services uses encrypted connections (HTTPS). However, no transmission over the internet can be guaranteed to be completely secure.</p>
+
+  <h2>11. Children's Privacy</h2>
+  <p>Our games are not directed at children under 13, and we do not knowingly collect personal information from children of that age. If you believe your child has provided us with data, contact us at the address in Section 14 and we will delete it.</p>
+
+  <h2>12. Accountability and Complaints</h2>
+  <p>If you believe we have not complied with this policy, please write to us first; we will review and respond to your complaint. If you are not satisfied with the outcome, you may contact the data protection authority in your country.</p>
+
+  <h2>13. Changes to This Policy</h2>
+  <p>We may update this policy from time to time. The current version is always published on this page with a new effective date. For significant changes we may also notify you in the game or on the store page.</p>
+
+  <h2>14. Data Controller and Contact</h2>
+  <p>Data controller: <strong>Siyah Küp Studio</strong><br>
+  Email: <a href="mailto:siyahkupstudio@gmail.com">siyahkupstudio@gmail.com</a></p>
+</article>
+</main>
+
+<footer>© 2026 Siyah Küp Studio. Tüm hakları saklıdır. · All rights reserved.</footer>
+</body>
+</html>
